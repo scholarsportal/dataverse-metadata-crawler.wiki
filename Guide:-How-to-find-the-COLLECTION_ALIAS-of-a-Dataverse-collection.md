@@ -14,7 +14,7 @@ For the University of Toronto Dataverse at
 `https://borealisdata.ca/dataverse.xhtml?alias=toronto`,  
 the **COLLECTION_ALIAS** is:  `toronto`
 
-<img src="https://github.com/user-attachments/assets/c56e2299-a95c-4cda-b614-3a89517768db" width="500">
+<img src="https://github.com/user-attachments/assets/c56e2299-a95c-4cda-b614-3a89517768db" alt="Browser showing the University of Toronto Dataverse URL with the alias=toronto parameter highlighted." width="500">
 
 ---
 
@@ -26,13 +26,9 @@ For a Dataverse collection with a URL like
 `https://dataverse.example.edu/dataverse/collection_name`,  
 the **COLLECTION_ALIAS** is:  `collection_name`
 
-<img src="https://github.com/user-attachments/assets/71a3c455-2cff-49c7-b77d-0636d5afa599" width="500">
+<img src="https://github.com/user-attachments/assets/71a3c455-2cff-49c7-b77d-0636d5afa599" alt="Browser showing the University of Toronto Dataverse URL with /toronto at the end of the path highlighted." width="500">
 
 ---
-
-
-
-
 
 ### Usage in the Tool
 
