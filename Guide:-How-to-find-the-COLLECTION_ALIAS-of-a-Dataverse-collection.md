@@ -27,3 +27,23 @@ For a Dataverse collection with a URL like
 the **COLLECTION_ALIAS** is:  `collection_name`
 
 <img src="https://github.com/user-attachments/assets/71a3c455-2cff-49c7-b77d-0636d5afa599" width="500">
+
+---
+
+
+
+
+
+### Usage in the Tool
+
+Once you have identified the **COLLECTION_ALIAS**, you can input it into the command.
+
+In this example, the **COLLECTION_ALIAS** is `toronto`. To run the tool with the following options:
+- Crawl the Representation & Data file dataset metadata (in JSON format) `[-d]`
+- Output the Representation & Data file dataset metadata in CSV format `[-s]`
+- Use the `latest` version of datasets in this collection `[-v VERSION]`
+
+Use the command:
+
+```bash
+python3 dvmeta/main.py -c 'toronto' -v 'latest' -d -s
