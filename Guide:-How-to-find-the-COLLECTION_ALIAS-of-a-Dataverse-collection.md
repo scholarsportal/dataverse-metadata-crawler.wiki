@@ -1,0 +1,29 @@
+# How to Find the **COLLECTION_ALIAS** of a Dataverse Collection
+
+The **COLLECTION_ALIAS** of a Dataverse collection is a unique identifier often visible in the URL when accessing a collection via the web interface.
+
+Here’s how to locate it:
+
+---
+
+### **Case 1: URL with `?alias=`**
+In URLs containing `?alias=`, the **COLLECTION_ALIAS** appears directly after the `alias=` parameter.
+
+**Example:**  
+For the University of Toronto Dataverse at  
+`https://borealisdata.ca/dataverse.xhtml?alias=toronto`,  
+the **COLLECTION_ALIAS** is:  `toronto`
+
+<img src="https://github.com/user-attachments/assets/c56e2299-a95c-4cda-b614-3a89517768db" width="500">
+
+---
+
+### **Case 2: URL Ending with a Slash (`/`)**
+For URLs that do not include `?alias=`, the **COLLECTION_ALIAS** might appear after the last `/` in the URL.
+
+**Example:**  
+For a Dataverse collection with a URL like  
+`https://dataverse.example.edu/dataverse/collection_name`,  
+the **COLLECTION_ALIAS** is:  `collection_name`
+
+<img src="https://github.com/user-attachments/assets/71a3c455-2cff-49c7-b77d-0636d5afa599" width="500">
