@@ -6,7 +6,7 @@ Here’s how to locate it:
 
 ---
 
-### **Case 1: URL with `?alias=`**
+## **Case 1: URL with `?alias=`**
 In URLs containing `?alias=`, the **COLLECTION_ALIAS** appears directly after the `alias=` parameter.
 
 **Example:**  
@@ -18,7 +18,7 @@ the **COLLECTION_ALIAS** is:  `toronto`
 
 ---
 
-### **Case 2: URL Ending with a Slash (`/`)**
+## **Case 2: URL Ending with a Slash (`/`)**
 For URLs that do not include `?alias=`, the **COLLECTION_ALIAS** might appear after the last `/` in the URL.
 
 **Example:**  
