@@ -1,4 +1,4 @@
-# How to Find the **COLLECTION_ALIAS** of a Dataverse Collection
+# How to find the **COLLECTION_ALIAS** of a Dataverse Collection
 
 The **COLLECTION_ALIAS** of a Dataverse collection is a unique identifier often visible in the URL when accessing a collection via the web interface.
 
