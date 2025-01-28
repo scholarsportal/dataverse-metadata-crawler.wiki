@@ -30,7 +30,7 @@ the **COLLECTION_ALIAS** is:  `collection_name`
 
 ---
 
-### Usage in the Tool
+## Usage in the Tool
 
 Once you have identified the **COLLECTION_ALIAS**, you can input it into the command.
 
