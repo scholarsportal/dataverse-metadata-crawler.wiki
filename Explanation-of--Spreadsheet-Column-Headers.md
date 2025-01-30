@@ -1,4 +1,3 @@
-# Explanation of  Spreadsheet Column Headers
 The following is a table that explains the CSV spreadsheet output column headers.
 
 | Column               | Description                                                                                                            | Repeatable Field                          |
