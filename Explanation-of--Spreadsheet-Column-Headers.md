@@ -19,7 +19,7 @@ The following is a table that explains the CSV spreadsheet output column headers
 | License             | License that is applied to the dataset.                                                                                | No                                        |
 | RestrictedFiles     | Number of restricted files in the dataset.                                                                             | No                                        |
 | TermsOfUse          | The 'Terms of Use' text (would only appear if a 'Custom Dataset Terms' is seleted for License/Data Use Agreement)      | No                                        |
-| RequestAcces        | Value in the request access field.                                                                                     | No                                        |
+| RequestAccess        | Value in the request access field.                                                                                     | No                                        |
 | TermsAccess         | Terms of access for restricted files field has a value.                                                                | No                                        |
 | DF_Hierarchy        | There is a file hierarchy visisble (in tree tab)                                                                       | No                                        |
 | DF_Tags             | Tags are applied to data files                                                                                         | No                                        |
@@ -67,7 +67,7 @@ The following is a table that explains the CSV spreadsheet output column headers
 | CM_Lang             | Value in Language field.                                                                                               | Yes                                       |
 | CM_ProdName         | Producer Name field has a value.                                                                                       | Yes                                       |
 | CM_ProdAff          | Producer Affiliation field has a value.                                                                                | Yes                                       |
-| CM_ProdAbrev        | Producer Abreviation Name field has a value.                                                                           | Yes                                       |
+| CM_ProdAbbrev        | Producer Abreviation Name field has a value.                                                                           | Yes                                       |
 | CM_ProdURL          | Value in Producer URL field.                                                                                           | Yes                                       |
 | CM_ProdLogo         | Producer Logo URL field has a value.                                                                                   | Yes                                       |
 | CM_ProdDate         | Value in Production Date field.                                                                                        | No                                        |
