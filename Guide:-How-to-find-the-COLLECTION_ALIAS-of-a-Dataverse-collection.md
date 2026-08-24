@@ -42,4 +42,5 @@ In this example, the **COLLECTION_ALIAS** is `toronto`. To run the tool with the
 Use the command:
 
 ```bash
-python3 dvmeta/main.py -c 'toronto' -v 'latest' -d -s
+dvmeta -c 'toronto' run-all
+```
